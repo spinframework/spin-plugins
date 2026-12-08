@@ -1,39 +1,39 @@
 {
   "name": "trigger-command",
   "description": "A Spin trigger that executes the WASI main function of a component.",
-  "version": "0.7.7",
+  "version": "0.7.8",
   "spinCompatibility": ">=2.0",
   "license": "Apache-2.0",
   "packages": [
     {
       "os": "linux",
       "arch": "amd64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.7/trigger-command-0.7.7-linux-amd64.tar.gz",
-      "sha256": "a943ff593d4b456698c54f729c80e1d6c8bed159d7dafdf8449fd58058e4acf8"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.8/trigger-command-0.7.8-linux-amd64.tar.gz",
+      "sha256": "c326ced6ec4eac1472a03d20249579b180f00bfe60dc76d934fe41c4f25ee0e1"
     },
     {
       "os": "linux",
       "arch": "aarch64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.7/trigger-command-0.7.7-linux-aarch64.tar.gz",
-      "sha256": "23f8d2ac84327946a50a37c86dae334e481125bd88b245a5d6d94414e8a2bead"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.8/trigger-command-0.7.8-linux-aarch64.tar.gz",
+      "sha256": "29cbbd18c0d40242a1069459a2e01ae529dfa87c2e4fc8562b5ad09e37b53ee4"
     },
     {
       "os": "macos",
       "arch": "amd64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.7/trigger-command-0.7.7-macos-amd64.tar.gz",
-      "sha256": "ae68411ec6676fcf738c947fd2715c5f4b56b308aaecb7075789e296383a0563"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.8/trigger-command-0.7.8-macos-amd64.tar.gz",
+      "sha256": "11f73230a20a78bc0294493d578faca95041a5be5ea5db8d7d04a7698290990f"
     },
     {
       "os": "macos",
       "arch": "aarch64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.7/trigger-command-0.7.7-macos-aarch64.tar.gz",
-      "sha256": "54e3912eec258486f1fcca2bddb03bde0c27db93f85cc3e80409039123cc5737"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.8/trigger-command-0.7.8-macos-aarch64.tar.gz",
+      "sha256": "257568b2d25a7f64a117ec537c75752ea21f567366203b5dc734fbc090abdb4a"
     },
     {
       "os": "windows",
       "arch": "amd64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.7/trigger-command-0.7.7-windows-amd64.tar.gz",
-      "sha256": "8cf656fbf700cdffd4d24a63aa8d11ff21559c0de516fbbd42afa1b1ae40daf8"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/command-v0.7.8/trigger-command-0.7.8-windows-amd64.tar.gz",
+      "sha256": "c477f361f4f1c24fd161aed4854cc3a06c0febb1d5cc050746a950a38441fe93"
     }
   ]
 }
