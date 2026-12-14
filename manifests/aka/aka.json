@@ -2,39 +2,39 @@
   "name": "aka",
   "description": "Akamai Functions plug-in.",
   "homepage": "https://techdocs.akamai.com/akamai-functions/docs/welcome",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "spinCompatibility": ">=3.1",
   "license": "Apache-2.0",
   "packages": [
     {
       "os": "linux",
       "arch": "amd64",
-      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.0.1-linux-amd64.tar.gz",
-      "sha256": "6a2224513dc1ec93c830374466968e909cd888f25a4a2e28b86490c14513e0bf"
+      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.1.0-linux-amd64.tar.gz",
+      "sha256": "f1b4ca33526e3c3d98339c329c631c26a3ed9974ab104b7b6e1d9951ee6b146e"
     },
     {
       "os": "linux",
       "arch": "aarch64",
-      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.0.1-linux-aarch64.tar.gz",
-      "sha256": "9dc4ad692310e007a9a29900eafb9ba81e059d152b38b38b3389f5bb4ee4e8b8"
+      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.1.0-linux-aarch64.tar.gz",
+      "sha256": "0a714553f405a5d4a233ce3ceae987362e90786273e030a1013ff82cbe2acf27"
     },
     {
       "os": "macos",
       "arch": "aarch64",
-      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.0.1-macos-aarch64.tar.gz",
-      "sha256": "f8be36af4803da5210b9f1de1811ea37b49bc38a84634857c140d9591dd5f9aa"
+      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.1.0-macos-aarch64.tar.gz",
+      "sha256": "03197927aa2ca66e07577845b60f9ec177a2292a72e0f244c86fc2a11589cd6c"
     },
     {
       "os": "macos",
       "arch": "amd64",
-      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.0.1-macos-amd64.tar.gz",
-      "sha256": "f8184f5724d31363e4bad9e7011091387cec440a6ab1c6d10c9263734203f77a"
+      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.1.0-macos-amd64.tar.gz",
+      "sha256": "15c04929ced7c4b42f27f5572b70cfab7140e9cb59895213abf4ba3f9ca1e33c"
     },
     {
       "os": "windows",
       "arch": "amd64",
-      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.0.1-windows-amd64.tar.gz",
-      "sha256": "eafa825f3df10dfe1a118c468bbff23c4d4b323abd228e3f472ee703480b47ac"
+      "url": "https://s3.amazonaws.com/fermyon-neutrino-artifacts-public/plugin/aka-1.1.0-windows-amd64.tar.gz",
+      "sha256": "148eb5cbc18cc63ac83ee46e99d9f00997b566ac758451666c478b2a8aaafd7c"
     }
   ]
 }
