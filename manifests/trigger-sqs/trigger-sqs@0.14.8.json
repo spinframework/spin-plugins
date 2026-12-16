@@ -1,0 +1,39 @@
+{
+  "name": "trigger-sqs",
+  "description": "A Spin trigger for Amazon SQS events",
+  "version": "0.14.8",
+  "spinCompatibility": ">=2.2",
+  "license": "Apache-2.0",
+  "packages": [
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/sqs-v0.14.8/trigger-sqs-0.14.8-linux-amd64.tar.gz",
+      "sha256": "47184eebf1a5521171d06136b4bdc89ed332917b1fed8ae5ae3b8a49db4410c8"
+    },
+    {
+      "os": "linux",
+      "arch": "aarch64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/sqs-v0.14.8/trigger-sqs-0.14.8-linux-aarch64.tar.gz",
+      "sha256": "70f0523963139b2811c07416d4ea2667d2c60d2f8ae60a809f6ad33c8ec553d4"
+    },
+    {
+      "os": "macos",
+      "arch": "amd64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/sqs-v0.14.8/trigger-sqs-0.14.8-macos-amd64.tar.gz",
+      "sha256": "ffb1d75a659488f1b288a74f81782ef3eab13e10de5e927e264662d4ae035e4f"
+    },
+    {
+      "os": "macos",
+      "arch": "aarch64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/sqs-v0.14.8/trigger-sqs-0.14.8-macos-aarch64.tar.gz",
+      "sha256": "f2e217e9fbd594dd45c9d36ef20052c469331ac7f7705795a1ec5395065bcd02"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/sqs-v0.14.8/trigger-sqs-0.14.8-windows-amd64.tar.gz",
+      "sha256": "f16ae3a72211ec31f0e5471d1533598a96a50df8e41dfe14cc5ace5748bde233"
+    }
+  ]
+}
