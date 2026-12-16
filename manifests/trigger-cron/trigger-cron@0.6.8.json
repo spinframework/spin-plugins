@@ -1,0 +1,39 @@
+{
+  "name": "trigger-cron",
+  "description": "A Spin trigger for Cron events",
+  "version": "0.6.8",
+  "spinCompatibility": ">=3.0",
+  "license": "Apache-2.0",
+  "packages": [
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/cron-v0.6.8/trigger-cron-0.6.8-linux-amd64.tar.gz",
+      "sha256": "9dc0f1a55cdaccfaa5e5563eba95aac784a2f62a0ff207dd697469e941e914bc"
+    },
+    {
+      "os": "linux",
+      "arch": "aarch64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/cron-v0.6.8/trigger-cron-0.6.8-linux-aarch64.tar.gz",
+      "sha256": "567ed3272735f1d36a0f9285ba959b30653d4c5697f9c9c6f2b597716ebc2ed2"
+    },
+    {
+      "os": "macos",
+      "arch": "amd64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/cron-v0.6.8/trigger-cron-0.6.8-macos-amd64.tar.gz",
+      "sha256": "ee41a2fb49f183f264a750935cb01360c234d3ab45570c3d7fe114b92f3bbe18"
+    },
+    {
+      "os": "macos",
+      "arch": "aarch64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/cron-v0.6.8/trigger-cron-0.6.8-macos-aarch64.tar.gz",
+      "sha256": "fdef099f70d1b7e7dc1dcf3ca84ad7f0829909acb056ff6f56d6fc7903bfc205"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/cron-v0.6.8/trigger-cron-0.6.8-windows-amd64.tar.gz",
+      "sha256": "6e608458282ab8b69ce916ed66ee670fd347c7a930ca0b23294b6143d39c255e"
+    }
+  ]
+}
