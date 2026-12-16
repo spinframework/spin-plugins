@@ -1,39 +1,39 @@
 {
   "name": "trigger-mqtt",
   "description": "A Spin trigger for MQTT events",
-  "version": "0.9.8",
+  "version": "0.9.9",
   "spinCompatibility": ">=2.0",
   "license": "Apache-2.0",
   "packages": [
     {
       "os": "linux",
       "arch": "amd64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.8/trigger-mqtt-0.9.8-linux-amd64.tar.gz",
-      "sha256": "e78f72ec04dbce1897fa7585119e0a68c1c7faa39a8fb200e3624eda66d633c7"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.9/trigger-mqtt-0.9.9-linux-amd64.tar.gz",
+      "sha256": "f83755a4955d96138598cf4d1eb1ad8960991c5ba750f5c21cad98f2337259b5"
     },
     {
       "os": "linux",
       "arch": "aarch64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.8/trigger-mqtt-0.9.8-linux-aarch64.tar.gz",
-      "sha256": "f2c472b63ce7af9482e1773628a2ed5b09ed3cf6bbb5d074c422c90a2a5e5365"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.9/trigger-mqtt-0.9.9-linux-aarch64.tar.gz",
+      "sha256": "f7146ac69c4e036624f7b75cbc11bd3af36a75e3b794749190ec7be10525e56a"
     },
     {
       "os": "macos",
       "arch": "amd64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.8/trigger-mqtt-0.9.8-macos-amd64.tar.gz",
-      "sha256": "32df511f9eefeb1a96de0e200d44975431ec294fc5ed3360854c60c0992c7cc4"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.9/trigger-mqtt-0.9.9-macos-amd64.tar.gz",
+      "sha256": "6652e811c98a54586c55ec655be5ae379ea81ff3c233fd9feebd26e9d4dacda9"
     },
     {
       "os": "macos",
       "arch": "aarch64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.8/trigger-mqtt-0.9.8-macos-aarch64.tar.gz",
-      "sha256": "bc5d7e2952acf166419b9a0bd221ab30aa3ee6ddf78598744b3881b7b9bdf325"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.9/trigger-mqtt-0.9.9-macos-aarch64.tar.gz",
+      "sha256": "e181fa345a070ab09d788a466b39312eda1c2c788d7a8ec425d63a66f1ac6929"
     },
     {
       "os": "windows",
       "arch": "amd64",
-      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.8/trigger-mqtt-0.9.8-windows-amd64.tar.gz",
-      "sha256": "0a357ec6bc6fb903b23a235753e0af3402c590a8e1556d6ba49c62f5c4c920e8"
+      "url": "https://github.com/spinframework/spin-trigger-plugins/releases/download/mqtt-v0.9.9/trigger-mqtt-0.9.9-windows-amd64.tar.gz",
+      "sha256": "661278c9d2b81abfef2229830dd7657a403ec755633866217f4a903bbc50f7b9"
     }
   ]
 }
